@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Agriculture Advisory</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🌾 Farmer Input Dashboard</h1>
+
+    <form action="/predict" method="POST" class="form-grid">
+
+    <div class="form-group">
+        <label>District</label>
+        <select name="district">
+            <option>Chennai</option>
+            <option>Coimbatore</option>
+            <option>Mumbai</option>
+            <option>Delhi</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Soil Type</label>
+        <select name="soil_type">
+            <option>Alluvial Soil</option>
+            <option>Red and Yellow Soil</option>
+            <option>Black Soil (Regur)</option>
+            <option>Laterite Soil</option>
+            <option>Arid / Desert Soil</option>
+            <option>Forest / Mountain Soil</option>
+            <option>Saline and Alkaline Soil</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Soil pH</label>
+        <input type="number" step="0.1" name="ph" required>
+    </div>
+
+    <div class="form-group">
+        <label>Season</label>
+        <select name="season">
+            <option>Kharif</option>
+            <option>Rabi</option>
+            <option>Zaid</option>
+        </select>
+    </div>
+
+    <button type="submit" class="submit-btn">Generate Advisory</button>
+
+</form>
+</div>
+
+</body>
+</html>

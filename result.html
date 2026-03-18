@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Advisory Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌾 AI Advisory Results</h1>
+
+    <div class="weather-box">
+        Live Weather in {{ district }} |
+        🌡 {{ temperature }} °C |
+        🌧 {{ rainfall }} mm
+    </div>
+
+    <div class="card">
+        <h3>🌾 Recommended Crop</h3>
+        <p>{{ crop }}</p>
+    </div>
+
+    <div class="card">
+        <h3>💧 Irrigation Advice</h3>
+        <p>{{ irrigation }}</p>
+    </div>
+
+    <div class="card">
+        <h3>🧪 Fertilizer Suggestion</h3>
+        <p>{{ fertilizer }}</p>
+    </div>
+
+    <div class="card">
+        <h3>🐛 Pest Risk</h3>
+        <p>{{ pest_risk }}</p>
+    </div>
+
+</div>
+
+</body>
+</html>
